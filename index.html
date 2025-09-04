@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Click to Open "https://www.wikipedia.org/"</title>
+</head>
+<body>
+
+  <h2>Open Third "https://www.wikipedia.org/"</h2>
+  <a id="dynamic-link" href="#" target="_blank" rel="noopener noreferrer">Click here to open the third party website</a>
+
+  <!-- Insert these scripts before closing </body> tag -->
+  <script src="config.js"></script>
+  <script>
+    document.getElementById('"https://www.wikipedia.org/"').href = thirdPartyURL;
+  </script>
+
+</body>
+</html>
